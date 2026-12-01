@@ -64,6 +64,7 @@
 "**Dungeons & Dragons: The Tyrant's Eye**" is the fourth Brian Eddy-designed pinball machine following his return to Stern in 2019. Tiamat, a once-banished five-headed dragon, plans to spread darkness across Faerûn. Players choose their class and embark on a journey to stop the threat. This machine features the **PinSave** feature, allowing players to resume playing from where they left off last game if they are using Insider Connected.
 
 # Layout: {#heading--layout}
+
 | Pro | Premium/LE |
 | :---: | :---: |
 | <img alt="Pro" src="assets/images/image1.jpeg" title="Pro playfield"/> | <img alt="Premium/LE" src="assets/images/image2.jpeg" title="Premium/LE playfield"/> |
@@ -148,6 +149,7 @@ Logged in players can choose to:
 For the cooperative game mode, each player's party members are level and item matched to their selected/loaded character just as if they were playing solo.
 
 # Skill Shots: {#heading--skillshots}
+
 | Skill Shot | How to Make |
 |---|---|
 | Short | Plunge and hit the upper loop. |
