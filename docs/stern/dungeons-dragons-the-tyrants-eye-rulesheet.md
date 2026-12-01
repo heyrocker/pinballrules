@@ -6,7 +6,6 @@
 
 *Additional edits made to allow a player to track their progress in the game for the different character classes associated with their insider connect account.*
 
-*Rulesheet converted from [Pinball Rule Sheets](https://pinballrulesheets.com/stern/dungeons-dragons-the-tyrants-eye-rulesheet.html)*
 - [Game Information](#heading--gameinfo)
 - [Layout](#heading--layout)
 - [Modes of Play](#heading--modesofplay)
