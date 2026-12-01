@@ -815,7 +815,7 @@ This mode is a 7-phase fight that incorporates elements of all of the prior map 
 1. **Phase 4** — Battle with a Shield Guardian located at the three center shots. Either shoot the white shots to sneak past him or attack him directly.
 1. **Phase 5** — Battle with 4 Helmed Horrors.
 1. **Phase 6** — Battle with 3 Skeleton Minotaurs. Skeleton Minotaurs will respawn if one isn't killed before the other.
-
+1. **Phase 7** - Final battle against Balinor, located at the three center shots. If the player failed **[Acquire the Lifeblood Armor](#heading--gauntlgrym)** they will need to destroy the armor first before attacking Balinor directly. Balinor fires firebolts from his gauntlet every few seconds dealing additional damage to the party.
 ### Player Progress
 
 | Character | Phase 1 | Phase 2 | Phase 3 | Phase 4 | Phase 5 | Phase 6 |
