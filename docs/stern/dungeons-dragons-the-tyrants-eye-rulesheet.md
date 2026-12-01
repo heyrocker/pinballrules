@@ -110,7 +110,7 @@ The following options are available:
 1. **Prolonged Competition Install**
     - Competition mode default game mode till next reboot.
 
-# Character Selection / Leveling Up
+# Character Selection / Leveling Up {#heading--class}
 
 Select a character at the start of the game by using the right flipper button to cycle through the available options. Each character is assigned a fixed class. Characters will level up automatically as they gain experience points (XP). This is typically through completing battles, finding treasure, and completing modes/quests. The other three members of the player's party are level-matched to the player's character. Equipped items are "copied" to the other party members, although they only impact the Armor Class (AC) or To-Hit rolls of the rest of the party.
 
@@ -165,7 +165,7 @@ The overall campaign progress and the party's location are represented by the ma
 - When resuming a saved campaign, a location can't be selected; the party automatically starts in the last city visited at the end of the previous game.
 - Plunging the ball will start or resume the campaign with the currently selected character and the selected/last location.
 
-### Location Quests/Modes
+### Location Quests/Modes {#heading--quests}
 
 The quests/modes at each location are depicted using 1, 2, and 3 inserts with an **Orange**, **White**, **Blue**, or **Purple** border.
 The player must travel between cities to complete the color matched level 1 and 2 modes in either order to unlock the same color level 3 mode in **Dragonspear Castle** or **Gauntlgrym**.
@@ -181,7 +181,7 @@ Once all of the leveled quests at a location are completed, the player can start
 
 ### Quest Completion
 
-Completed modes and cities are lit solid ~**red~** if the mode/dungeon was failed or **green** if it was cleared successfully.
+Completed modes and cities are lit solid **red** if the mode/dungeon was failed or **green** if it was cleared successfully.
 There are no penalties for failing most campaign modes.
 
 **If the player loses a level 3 mode, they will miss out on their associated artifact.**
@@ -392,7 +392,7 @@ Travel to Darkhold must first be enabled by completing any town dungeon mode.
 
 - Travel Destination Options: Dragonspear Castle, Gauntlgrym, Greenest, Kobold Town, Westgate, Arabel
 
-### Dragonspear Castle
+### Dragonspear Castle {#heading--dragonspear}
 
 **(Orange 3) Prison Break**
 1. **Phase 1** — Battle with 3 undead dragonborn.
@@ -584,7 +584,7 @@ On competition mode, the player can only start one dungeon crawl per ball in pla
 
 ## Multiballs {#heading--multiballs}
 
-### Dragon Multiball / Town Celebration Multiball
+### Dragon Multiball / Town Celebration Multiball {#heading--dragon}
 
 Hit the 3-bank standup targets under Rath to spell DRAGON to light this multiball at the right orbit and side ramp (the latter shot is only lit when no other modes are running). The first time it is started in a game, letters will be spotted for every 2 3-bank targets completed. Afterwards, all three must be hit to spot a letter. The current Dragon Multiball level per party member is saved via Insider Connected, and maxes out at level 10.
 
@@ -600,7 +600,7 @@ If the player **defeats Rath**, the game immediately begins **Town Celebration M
 
 Draining down to one ball ends the Town Celebration Multiball. After completing Town Celebration Multiball, the next purchase from Fizmo will be 50% off its normal price for that town.
 
-### Gelatinous Cube Multiball
+### Gelatinous Cube Multiball {#heading--cube}
 
 Shoot the left orbit to lower the ramp at its entrance, then shoot the left ramp. This must be repeated 1–4 times, with the same ball, before it will be held at the gelatinous cube magnet. The amount of shots required can be set by the operator and defaults to medium:
 - **Easy:** 1 shot
@@ -777,7 +777,7 @@ Light extra ball at the right ramp by:
 
 #### On competition mode, or if the max extra ball limit has been reached, extra balls are worth 25M (50M with 2x scoring running).
 
-### End-of-Ball Bonuses
+### End-of-Ball Bonuses {#heading--bonus}
 
 - 100k points per town mode completed
 - ?k per dungeon crawl
@@ -785,7 +785,7 @@ Light extra ball at the right ramp by:
 - 10k per gem
 - 10k points per belongings collected, 100k per set
 
-## Standard Wizard Modes {#heading--other}
+## Standard Wizard Modes {#heading--wizard}
 
 ### Tiny's Dice Game (Mini-Wizard Mode) {#heading--tinys}
 
