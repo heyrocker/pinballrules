@@ -1,3 +1,9 @@
+---
+title: "Dungeons & Dragons: The Tyrant's Eye Rulesheet"
+manufacturer: "Stern Pinball"
+opdb_id: "GK1Ej"
+---
+
 # Dungeons & Dragons: The Tyrant's Eye
 
 *Rulesheet converted from [Pinball Rule Sheets](https://pinballrulesheets.com/stern/dungeons-dragons-the-tyrants-eye-rulesheet.html)*
