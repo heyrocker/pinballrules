@@ -21,7 +21,7 @@
 
 | Pro | Premium/LE |
 |---|---|
-| ![image](assets/image1.jpeg) | ![image](assets/image2.jpeg) |
+| <img alt="Pro" src="assets/images/image1.jpeg" title="Pro playfield"/> | <img alt="Premium/LE" src="assets/images/image2.jpeg" title="Premium/LE playfield"/> |
 
 # Tracking an individual player's progress in the story
 
