@@ -6,7 +6,51 @@
 
 *Additional edits made to allow a player to track their progress in the game for the different character classes associated with their insider connect account.*
 
-# Game Information & Overview
+-*Rulesheet converted from [Pinball Rule Sheets](https://pinballrulesheets.com/stern/dungeons-dragons-the-tyrants-eye-rulesheet.html)*
++- [Game Information](#heading--gameinfo)
++- [Layout](#heading--layout)
++- [Modes of Play](#heading--modesofplay)
++- [Character Selection/Leveling Up](#heading--class)
++  - [Insider Connected Save Features](#heading--insiderconnected)
++- [Skill Shots](#heading--skillshots)
++- [The Campaign Map](#heading--map)
++  - [Location Quests/Modes](#heading--quests)
++    - [Greenest](#heading--greenest)
++    - [Westgate](#heading--westgate)
++    - [Arabel](#heading--arabel)
++    - [Kobold Town](#heading--koboldtown)
++    - [Darkhold](#heading--darkhold)
++    - [Dragonspear Castle](#heading--dragonspear)
++    - [Gauntlgrym](#heading--gauntlgrym)
++  - [Traveling Between Locations](#heading--travel)
++  - [Battles & Ranged Attacks (Action Button)](#heading--battles)
++  - [Stealth Missions](#heading--stealth)
++- [Dungeon Crawls](#heading--dungeons)
++- [Multiballs](#heading--multiballs)
++   - [Dragon Multiball/Town Celebration Multiball](#heading--dragon)
++   - [Gelatinous Cube Multiball](#heading--cube)
++- [Other Scoring](#heading--other)
++  - [Critical Hits](#heading--crits)
++  - [Healing Potions](#heading--healpots)
++  - [Belongings](#heading--belongings)
++  - [Gems](#heading--gems)
++  - [Fizmo (Shopkeeper)](#heading--fizmo)
++  - [Treasure Chests / Mimic Hurry-Up](#heading--mimic)
++  - [Equipment](#heading--equipment)
++    - [Legendary Equipment](#heading--legendary)
++  - [Artifacts](#heading--artifacts)
++  - [Hidden Temple (2x Scoring)](#heading--temple)
++  - [Shield (Ball Saver)](#heading--shield)
++  - [Extra Balls](#heading--extraballs)
++  - [End-of-Ball Bonuses](#heading--bonus)
++- [Wizard Modes](#heading--wizard)
++  - [Tiny's Dice Game (Mini-Wizard Mode)](#heading--tinys)
++  - [Tavern Brawl (Mini-Wizard Mode)](#heading--tavern)
++  - [Ritual of the Chosen (Wizard Mode - Bard Unlock)](#heading--wizardritualchosen)
++  - [Rescue the King (Wizard Mode - Barbarian Unlock)](#heading--wizardrescue)
++  - [The Undermountain (Wizard Mode - Ranger Unlock)](#heading--wizardundermountain)
+
+# Game Information & Overview: {#heading--gameinfo}
 
 - **Lead Designer:** Brian Eddy
 - **Code/Rules:** Dwight Sullivan, Corey Stup, Elizabeth Gieske, David Sullivan
@@ -19,9 +63,15 @@
 
 "**Dungeons & Dragons: The Tyrant's Eye**" is the fourth Brian Eddy-designed pinball machine following his return to Stern in 2019. Tiamat, a once-banished five-headed dragon, plans to spread darkness across Faerûn. Players choose their class and embark on a journey to stop the threat. This machine features the **PinSave** feature, allowing players to resume playing from where they left off last game if they are using Insider Connected.
 
+# Layout: {#heading--layout}
 | Pro | Premium/LE |
-|---|---|
+| :---: | :---: |
 | <img alt="Pro" src="assets/images/image1.jpeg" title="Pro playfield"/> | <img alt="Premium/LE" src="assets/images/image2.jpeg" title="Premium/LE playfield"/> |
+
+## Playfield features exclusive to the Premium/LE models include:
+* Rath dragon head has two axis movement instead of up/down.
+* Rath sculpt will eject pinballs during **[Dragon Multiball](#heading--dragon)**.
+* A pop-up scoop will raise out of the playfield to capture a ball and start **[Dungeon Crawl](#heading--dungeons)** mode, and as a featured shot in other modes.
 
 # Tracking an individual player's progress in the story
 
@@ -31,8 +81,7 @@
 - Additionally, the 3 special wizard mode "**story endings**" are one-time only, and result in a player being locked until suceededing or failing.
 - The only recourse in this scenario is to reset a character classes progress and start over from level 1.
 
-# Modes of Play
-
+# Modes of Play: {#heading--modesofplay}
 These modes are accessible by holding both flipper buttons during attract mode until a menu appears.
 The following options are available:
 1. **Standard**
@@ -90,8 +139,7 @@ Unlock additional characters by completing the campaign. These unlocked characte
 | Goregath | Goliath Barbarian | Rage (replaces ranged weapons), collects all lit shots once per ball, recharges at 5 enemies defeated); Extra damage to Abishai & Yugoloths | 14 HP<br>13 AC 20% Luck<br>200 Gold | 19 / 13  / 15<br>10 / 12  / 13 | Rescue the King |  |
 | Rowan | Human Freewander Fighter | Add-a-ball during any multiball, once per ball | 13 HP<br>18 AC<br>0% Luck<br>150 Gold | 17 / 15  / 16<br>14 / 14  / 11 | *Unlocked with official topper connected* |  |
 
-## Insider Connected Save Features
-
+## Insider Connected Save Features: {#heading--insiderconnected}
 If the player signs in using Insider Connected, campaign progress with the selected character is automatically saved. Each character's stats, items, and campaign progress are saved separately. Character level/items/stats are not "shared" between separate campaigns. The legendary equipment earned through later levels of dungeon crawl also disappears once the game ends regardless of whether the player is signed in.
 Logged in players can choose to:
 - Start a new campaign with a character that does not have a saved campaign,
@@ -99,8 +147,7 @@ Logged in players can choose to:
 - Hold the action button to do a "one shot" and start a new campaign with the saved character from the beginning without saving progress.
 For the cooperative game mode, each player's party members are level and item matched to their selected/loaded character just as if they were playing solo.
 
-## Skill Shots
-
+# Skill Shots: {#heading--skillshots}
 | Skill Shot | How to Make |
 |---|---|
 | Short | Plunge and hit the upper loop. |
@@ -110,8 +157,7 @@ For the cooperative game mode, each player's party members are level and item ma
 
 - **The skill shot value is 2M × a multiplier equal to the ball it was collected on (extra balls add +1x to the multiplier). The super and MXV skill shots start at 6M.**
 
-## The Campaign Map
-
+# The Campaign Map: {#heading--map}
 The overall campaign progress and the party's location are represented by the map of Mid-West Faerûn from the Forgotten Realms setting and the inserts on the playfield located between the slings. The player selects a starting location for their party at the beginning of a new campaign by pressing the left flipper button to cycle through the location options while selecting their character/class.
 - Players can choose to start in **Greenest**, **Westgate**, **Arabel**, or **Kobold Town**, with the corresponding city insert flashing yellow on the map.
 - When resuming a saved campaign, a location can't be selected; the party automatically starts in the last city visited at the end of the previous game.
@@ -144,7 +190,7 @@ There are no penalties for failing most campaign modes.
 
 ## Locations
 
-### Greenest
+### Greenest {#heading--greenest}
 
 The Orange and White town quests/modes in Greenest have two options. Players can choose to do either the White 1A or 1B, and Orange 2A or 2B options, but not both A and B options for the same color in the same campaign. There is no main advantage or drawback with either option.
 - **(White 1A) Attack the Dwarves** — Attack the dwarves to help Balinor. Battle with Dwarves. Hit red shots to damage dwarves, or white shots to collect Ore.
@@ -193,8 +239,7 @@ The Orange and White town quests/modes in Greenest have two options. Players can
 
 #### Travel Destination Options: Dragonspear Castle, Darkhold, Westgate
 
-### Westgate
-
+##### Westgate: {#heading--westgate}
 - **(Blue 1) Zombie Sailors** — Stop the zombies from attacking Westgate. Two-wave battle with zombies.
 
 ### Player Progress
@@ -236,8 +281,7 @@ The Orange and White town quests/modes in Greenest have two options. Players can
 
 #### Travel Destination Options: Greenest, Darkhold, Arabel
 
-### Arabel
-
+##### Arabel: {#heading--arabel}
 - **(Purple 1) Retrieve a Potion for Nighdaar** — Help Nighdaar with the war of dragons. Series of 3 hurry up shots. Starts at the middle spinner shot, then left orbit, then side ramp. If you wait long enough, the shots will "spread out" in each phase to help complete the mode easier.
 
 ### Player Progress
@@ -279,8 +323,7 @@ The Orange and White town quests/modes in Greenest have two options. Players can
 
 #### Travel Destination Options: Westgate, Darkhold, Kobold Town
 
-### Kobold Town
-
+##### Kobold Town: {#heading--koboldtown}
 - **(Orange 1) Rescue Missing Miners** — Investigate why there are missing Kobold miners. Battle with single Bulette. Hitting orange roaming shots rescues Kobolds and awards 5M + 500k points per Kobold. Defeating the Bulette or rescuing four Kobolds ends the mode.
 - **(White 2) Break Into the Kobold Vault** — Help Balinor retrieve his missing breastplate. Pass 30 seconds while shooting shots (side shots, shortcut, or right ramp count), or drain the current ball, to start a battle with 3 Spectators (one at a time). After defeating the spectators and hitting at least 6 shots the cyan shots will light to complete the mode.
 - **(Purple 2) Spy On Puck** — Nighdaar thinks something is going on in Kobold Mining Town. Stealth Mission — All shots are lit with purple arrows. Mode completion requires hitting 10 purple shots. Hitting a shot will clear it for a period of time and light 2x progress for the next shot, and hitting slings reduces the stealth meter. Reaching 0% stealth starts a battle with two Kobold Guards and removes purple shots until the battle is complete.
@@ -325,8 +368,7 @@ The Orange and White town quests/modes in Greenest have two options. Players can
 
 #### Travel Destination Options: Darkhold, Arabel, Gauntlgrym
 
-### Darkhold
-
+##### Darkhold: {#heading--darkhold}
 Travel to Darkhold must first be enabled by completing any town dungeon mode.
 - **Bonus Round: Goblin Portal** — Fight an infinite number of goblins. The bonus round has an unlimited ball save and behaves the same way as a normal battle would. The mode only ends if you tilt out of it, or if all four of your party members die.
 
@@ -418,8 +460,7 @@ Travel to Darkhold must first be enabled by completing any town dungeon mode.
 
 #### Travel Destination Options: Gauntlgrym, Greenest, Darkhold
 
-### Gauntlgrym
-
+##### Gauntlgrym: {#heading--gauntlgrym}
 **(Purple 3) Slaad Assassin**
 1. **Phase 1** — Battle with 2 Red Slaad.
 1. **Phase 2** — 60-second timer starts. 3 shots are lit (random each wave) to light, then build the spinner value. The timer stops when the spinner value is being scored. On the 3rd lit spinner shot, the mode is completed successfully and cyan shots light to award Oculus Longbow.
@@ -487,12 +528,11 @@ Travel to Darkhold must first be enabled by completing any town dungeon mode.
 
 #### Travel Destination Options: Dragonspear Castle, Darkhold, Kobold Town
 
-## Traveling Between Locations
-
+## Traveling Between Locations: {#heading--travel}
 The player starts the game in travel mode, with the party moving to the location that they pressed with the left flipper at the start of the game. During travel mode, some shots are lit with blue arrows. Shots will randomly spawn enemies, with more difficult ones spawning in the Underdark if the player is headed to Dragonspear Castle or Gauntlgrym. The enemy difficulty increases for players who are past level 7. Hitting three blue shots, killing all enemies in the battle, entering the Dungeon Crawl, or draining will exit travel mode and put the party in the new location.
 Once the player reaches the city, they can re-enter travel mode by shooting a yellow "choose action" shot (the same way they would start a location mode), and selecting the city they want to travel to.
 
-## Battles
+## Battles {#heading--battles}
 
 Battles are the meat of the game and the main way of leveling up your characters. Many of the location modes revolve around battles for their duration, and the player can also encounter random enemies if they are traveling or exploring a dungeon.
 
@@ -510,7 +550,7 @@ To deal long-ranged damage, hold the action button. A blue arrow shot will begin
 
 **Note: As the Wizard, no ranged weapons can be purchased or upgraded from Fizmo. As the Barbarian, ranged weapons are disabled and the game will make an effort to never give any ranged weapons.**
 
-## Stealth Missions
+## Stealth Missions {#heading--stealth}
 
 Stealth missions are a special type of mode that requires performing certain actions with a stealth meter. Stealth mechanics are used in the following quests: Spy on Puck (Purple 2), phase 1 of Mystery at the Bottom of the Mine (Kobold Town Dungeon), and phase 1 of Rescue the King.
 
@@ -518,7 +558,7 @@ The meter starts at 100% stealth and decreases each time the ball hits a sling. 
 
 If the stealth meter reaches 0%, a battle starts which pauses the main objectives until the battle is completed. Battles are only triggered once per stealth mode, so successfully completing the battle will allow unhindered main objective completion.
 
-## Dungeon Crawls
+## Dungeon Crawls {#heading--dungeons}
 
 Light dungeon crawl by hitting the Dungeon standup targets near the right orbit and side ramp, or spot targets by hitting the center spinner (only applicable for the first 3 dungeon crawls of a game). Once lit, start the dungeon crawl mode based on the table model:
 - **Pro:** Hit the spinner again within 15 seconds.
@@ -540,7 +580,7 @@ If the player drains during dungeon crawl, their progress will be saved. The pla
 
 On competition mode, the player can only start one dungeon crawl per ball in play, and no ball save is given.
 
-## Multiballs
+## Multiballs {#heading--multiballs}
 
 ### Dragon Multiball / Town Celebration Multiball
 
@@ -570,9 +610,9 @@ During gelatinous cube multiball, four shots are lit at a time for jackpots: the
 
 After playing gelatinous cube multiball, it must be requalified by completing any map mode.
 
-## Other Scoring
+## Other Scoring  {#heading--other}
 
-### Critical Hits
+### Critical Hits {#heading--crits}
 
 Hitting the captive ball target will start it flashing for 15 seconds. Hitting it again will award a critical hit and give various perks to the player:
 - If they are in a mode, battle or otherwise, it will spot a lit mode shot or damage shot. Damage shots take priority over mode shots. It won't spot final shots during modes or intersection shots during dungeon crawls.
@@ -580,7 +620,7 @@ Hitting the captive ball target will start it flashing for 15 seconds. Hitting i
 - It will advance one shot towards gelatinous cube multiball if the left orbit ramp isn't lowered, and gelatinous cube multiball can be advanced.
 - It will advance towards starting 2x scoring, but will never start it.
 
-### Healing Potions
+### Healing Potions {#heading--healpots}
 
 Party members will take damage in battle modes as monsters attack. The party is automatically healed when they reach a city or after a mode is completed.
 However, if the party has healing potions, they can be used during multi-phase Town Dungeons to restore HP by shooting green shots between phases/levels before moving to the next level. The player can store up to 3 healing potions at a time, and HP healed is impacted by class and level:
@@ -592,17 +632,17 @@ A green potion icon on the UI indicates the number of available healing potions 
 - You can buy 3 potions from Fizmo if offered.
 - Some treasure chests give 3 potions.
 
-### Belongings
+### Belongings {#heading--belongings}
 
 Every shot on the playfield corresponds to a different belonging. Each belonging adds 10k to end-of-ball bonus, and collecting full sets of belongings increases the value for each shot by 10k and adds 100k to end-of-ball bonus. Full sets of belongings can also be purchased from Fizmo.
 
 Shooting the upper loop repeatedly will spot one belonging towards completing the current set.
 
-### Gems
+### Gems {#heading--gems}
 
 During single-ball play, every dragon target hit will award 1, 2, or 3 gems. 10 gems can also be bought from Fizmo. Gems score 10k each in end-of-ball bonus, and collecting 50 gems over the course of the game will light the extra ball at the right ramp.
 
-### Fizmo (Shopkeeper)
+### Fizmo (Shopkeeper) {#heading--fizmo}
 
 Earn gold by winning battles, shooting the yellow triangle shots left behind by defeated enemies, and opening up treasure chests found in town dungeons or Dungeon Crawls.
 If the player is in a town (i.e. not in a dungeon, mode, or traveling) and has enough gold to purchase an item in the shop, they can shoot the left eject to shop at Fizmo's. Each town's shop will contain a set of purchase options from the following lists, with the medium and big items split across all seven locations (so one item from both lists):
@@ -641,7 +681,7 @@ The prices are halved for the next visit if a player completes dragon multiball,
 
 Each town has a different fixed set of items that are updated every Sunday.
 
-### Treasure Chests / Mimic Hurry-Up
+### Treasure Chests / Mimic Hurry-Up {#heading--mimic)
 
 Treasure chests can be lit at the left eject in various ways throughout the game:
 - Completing a battle phase during any town dungeon mode
@@ -654,7 +694,7 @@ Rarely, the treasure chest will turn out to be a **Mimic**, which starts the Mim
 
 With the topper installed, each treasure chest found or mimic encountered awards one letter in TREASURE CHEST. Completing the words qualifies the Mimic Mania topper mode.
 
-### Equipment
+### Equipment {#heading--equipment}
 
 Earn equipment by finding it in treasure chests, or by selecting them from Fizmo's if he has magical weapons, magical armor, or trinkets for sale.
 
@@ -668,7 +708,7 @@ There are various different modifiers for equipment based on their "flavor". For
 - **Accuracy:** Reduces the speed that the ranged weapon blue arrows move at.
 - **Power:** Increases the time the shield stays up for.
 
-### Legendary Equipment
+### Legendary Equipment {#heading--legendary}
 
 Legendary equipment can be earned by reaching levels 2, 3, 4, or 5 of dungeon crawl, then finding the treasure room hidden within any of those levels. The order that these four pieces of equipment are given in resets along with the dungeon crawl maps every Sunday.
 
@@ -679,7 +719,7 @@ All legendary equipment gives the player 10 uses by default, and up to 20 can be
 - **Glass Armor of Immortality:** The next damage dealt by an enemy is negated.
 - **Glass Shield of Endurance:** The shield stays up for twice as long.
 
-### Artifacts
+### Artifacts {#heading--artifacts}
 
 Players can collect artifacts by completing level 3 missions in Dragonspear Castle and Gauntlgrym.
 
@@ -708,13 +748,13 @@ Players can collect artifacts by completing level 3 missions in Dragonspear Cast
 
 #### If the player failed in collecting any artifact, Fizmo can offer 2nd chances to obtain them.
 
-### Hidden Temple (2x Scoring)
+### Hidden Temple (2x Scoring) {#heading--temple}
 
 Light the hidden temple by shooting the "secret door" bar target in front of it, or by hitting the hidden temple itself, two times; once to start the target flashing, then again in 20 seconds. When lit, shoot the hidden temple to start timed 2x scoring for 20 seconds.
 
 Shoot the secret door or hidden temple again while 2x scoring is running to extend the timer by +5 seconds.
 
-### Shield (Ball Saver)
+### Shield (Ball Saver) {#heading--shield}
 
 The shield is a unique metal bar located between the flippers that saves balls headed straight down the middle. It is activated by pressing the action button when flashing.
 Flipping a pinball stopped against the left or right side of the shield will often hit the right ramp or left orbit, respectively.
@@ -724,7 +764,7 @@ Relight the action button/shield insert by lighting the set of 4 return lane ins
 
 - The Glass Shield of Endurance also extends the time that the shield is raised to 2x its normal length.
 
-### Extra Balls
+### Extra Balls {#heading--extraballs}
 
 Light extra ball at the right ramp by:
 - Starting two map modes
@@ -743,9 +783,9 @@ Light extra ball at the right ramp by:
 - 10k per gem
 - 10k points per belongings collected, 100k per set
 
-## Standard Wizard Modes
+## Standard Wizard Modes {#heading--other}
 
-### Tiny's Dice Game (Mini-Wizard Mode)
+### Tiny's Dice Game (Mini-Wizard Mode) {#heading--tinys}
 
 Qualified by buying from Fizmo in a town shop, or by starting three modes (either numbered modes or town dungeons). Once lit, shooting the center spinner starts the timed mode.
 
@@ -753,7 +793,7 @@ Hitting the center spinner collects the spinner value (25k per spin). All other 
 
 > **Prem/LE Only:** The dungeon entrance will pop up and down during the mode. Hitting the entrance will increase the spinner value, instead of the spinner itself raising it.
 
-### Tavern Brawl (Mini-Wizard Mode)
+### Tavern Brawl (Mini-Wizard Mode) {#heading--tavern}
 
 Tavern Brawl is a two ball multiball mode qualified after completing all of the following:
 - Starting dragon multiball
@@ -772,7 +812,7 @@ This game is designed to allow a player to advance along their journey.
 
 There are three separate endings to a player's journey, and completion of each unlocks a special character class.
 
-### Ending 1 - Ritual of the Chosen (Bard Unlock)
+### Ending 1 - Ritual of the Chosen (Bard Unlock) {#heading--wizardritualchosen}
 
 Ritual of the Chosen is a wizard mode located in Dragonspear Castle that is available after clearing the Town Dungeon mode, The Lich of Dragonspear Castle. After finishing the Town Dungeon, the side ramp, center shot, and right ramp are lit blue to start this mode.
 
@@ -804,7 +844,7 @@ Once the timer expires, the ball save stops and a multiball mode with 2 plus any
 
 #### Completing this mode resets the campaign map and unlocks the Bard as a selectable character in future game starts.
 
-### Ending 2 - Rescue the King (Barbarian Unlock)
+### Ending 2 - Rescue the King (Barbarian Unlock) {#heading--wizardrescue}
 
 Rescue the King is a wizard mode located in Gauntlgrym that is available after clearing the Town Dungeon mode, The Battle of Gauntlgrym. After finishing the Town Dungeon, the side ramp, center shot, and right ramp are lit blue to start this mode.
 
@@ -834,7 +874,7 @@ This mode is a 7-phase fight that incorporates elements of all of the prior map 
 
 #### Completing this mode resets the campaign map and unlocks the Barbarian as a selectable character in future game starts.
 
-### Ending 3 - The Undermountain (Ranger Unlock)
+### Ending 3 - The Undermountain (Ranger Unlock) {#heading--wizardundermountain}
 
 The Undermountain is a wizard mode that can only be accessed by going certain paths in the The Lich of Dragonspear Castle or The Battle of Gauntlgrym town dungeons:
 - During the former: select "Stay and fight Sammaster" then defeat him.
