@@ -95,6 +95,7 @@ This lists how many points an extra ball is worth in tournament mode. Each secti
 | **Robo-War** | **500k**<br>• Lit at one of the three top lanes, alternating with bumper hits, once the alpha drop targets are completed in order. | **500k**<br>• Lit at one of four different lanes, alternating with bumper, slingshot and spinner hits, once ROBOWAR is spelled. | No |
 | **Rock** | **500k**<br>• Lit at the full loop shot once bonus is maxed out. | **500k**<br>• Awarded for advancing the scoring level to 4 with enough drop target hits. | No |
 | **Rush** | **10M**<br>• Lit by making ~4 ramp shots, collecting 5 albums, upgrading the time machine to year 2062, or as a topper mystery award.<br>•Can either be lit at the side scoop or shot behind the upper flipper. Slingshots alternate which shot is lit to collect. | | No |
+| **Scared Stiff** | **2M**<br>• Big Points award replaces extra ball for collecting 3 eyeballs in Spin the Spider. | | No |
 | **The Simpsons Pinball Party** | **2M** | | |
 | **Sonic the Hedgehog** | **10M**<br>• Lit by collecting 100 rings, defeating 3 bosses, or finding Froggy.<br>• Collect at center ramp. | | No |
 | **The Sopranos** | **10M**<br>• Advance rank to Acting Capo with safes/envelopes.<br>• Collect at spinner. | **25M**<br>• Complete 3 episodes (cannot time out).<br>• Collect at spinner. | No |
