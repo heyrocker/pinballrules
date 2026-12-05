@@ -54,13 +54,11 @@ Eggman will confront Sonic and the player can attack him with a well-aimed shot 
 **On subsequent & locked balls**:
 Lock in an award by plunging the ball or selecting it using the flippers. Then hit any white shot on the right side of the playfield to score the locked-in award, or the pink shot (which moves from right to left and back) to score a super skill shot award. Short plunging the ball will start the skill shot sequence with the shots on the left side of the playfield instead. The difficulty increases with every skill shot made, reducing the number of lit shots.
 
-- **Chao** - Adds +1 chao egg to the next round of **[advance Chao](#heading--chao)** shots. *Super Skill Shot* - Chao egg spawns are doubled for the rest of the ball.
-- **Bonus X** - Increases bonus multiplier +1x. *Super Skill Shot* - Increases bonus multiplier +3x and holds bonus X, or adds +4x bonus if bonus X is already held.
-- **Checkpoint** - Advances to the next checkpoint in the current **[zone](#heading--zones)**. *Super Skill Shot* - Awards one expert shot's worth of progress, boosts scoring for the current zone, and removes 10 seconds off the zone timer.
-- **Award Hero** - Spots missing HERO lanes, then spots one hero's worth of progress towards **[Sonic Heroes Multiball](#heading--heroes)**, then spots one hero & 2 HERO lanes for each subsequent skill shot. *Super Skill Shot* - Spots one, then two, then three heroes.
+- **Chao** - Adds +1 chao egg to the next round of **[advance Chao](#heading--chao)** shots. *Super Skill Shot* - Chao egg spawns are doubled for the rest of the ball. Disabled if advance Chao is already lit.
+- **Bonus X** - Increases bonus multiplier +1x. *Super Skill Shot* - Increases bonus multiplier +3x and holds bonus X, or adds +4x bonus if bonus X is already held. Disabled if bonus X is maxed at 25x.
+- **Checkpoint** - Advances to the next checkpoint in the current **[zone](#heading--zones)**. *Super Skill Shot* - Awards one expert shot's worth of progress, boosts scoring for the current zone, and removes 10 seconds off the zone timer. Disabled if player is at the goal ring.
+- **Award Hero** - Spots missing HERO lanes, then spots one hero's worth of progress towards **[Sonic Heroes Multiball](#heading--heroes)**, then spots one hero & 2 HERO lanes for each subsequent skill shot. *Super Skill Shot* - Spots one, then two, then three heroes. Disabled if all heroes are earned on a team and it hasn't been changed yet.
 - **Rings** - Awards 10 **[rings](#heading--rings)** + 5 per skill shot up to 25. *Super Skill Shot* - Awards 25 rings + 5 per super skill shot up to 50, and increases the value of rings in **[end-of-ball bonus](#heading--bonus)**.
-
-Awards will be disabled under certain conditions. **Checkpoint** won't be given if the player is at the Goal Ring of a zone. **Award Hero** won't be given if the player has all three members on a team collected and hasn't changed the lit team yet.
 
 <h2 id="heading--zones">Zones & Boss Battles:</h2>
 
@@ -153,9 +151,9 @@ The shot maps per zone can be viewed below. Generally, the 1x & 2x shots are all
 
 |Checkpoint #|**1x**|**2x**|**3x**|
 | --- | --- | --- | --- |
-|Start|Left orbit|N/A|Right lab orbit|
+|Start|Left orbit|N/A|Right lab orbit (shortcut)|
 |1|Center ramp|Left or right ramp|N/A|
-|2|Lockup|Center ramp|Lab spinner|
+|2|Lockup|Center ramp|Lab spinner (shortcut)|
 
 </details>
 
@@ -165,10 +163,10 @@ Eggman will then present himself and Boss Battle will activate. Shoot the center
 
 - Boss 1 - Start boosted **[Tails hurry-up](#heading--tails)** (+25% of the value from the defeated boss)
 - Boss 2 - Qualify **[Casino Night feature mode](#heading--casino)**
-- Boss 3 - Light **[extra ball](#heading--extraballs)**
-- Boss 4 (hit lab shots to lower, center drop target active) - Qualify **Boss Rush feature mode**
-- Boss 5 (hit lab orbits to lower) - **[+5x bonus X](#heading--bonus)**
-- Boss 6 - Big Points (50M)
+- Boss 3 (flippers can no-hold) - Light **[extra ball](#heading--extraballs)**
+- Boss 4 (hit lab shots to lower, center drop target active, flippers can no-hold) - Qualify **Boss Rush feature mode**
+- Boss 5 (hit lab orbits to lower, center drop target active, flippers can reverse) - **[+5x bonus X](#heading--bonus)**
+- Boss 6 - (center drop target blocks ramp, flippers can reverse & no-hold) - Big Points (50M)
 - Boss 7 - Qualify Casino Night feature mode
 - Boss 8 - Big Points (75M)
 - Boss 9 - Qualify Boss Rush feature mode
@@ -200,7 +198,7 @@ Press your luck on the giant slot machine! This mode starts with 60 seconds of b
 
 Some possible tasks for each stage are:
 - Stage 1: Chao target then Froggy target; Bash target *or* left orbit; Left orbit *or* left ramp; 1 lockup drop target; 2 ramp shots; 2 orbit shots; 1 Badnik target
-- Stage 2: 4 ramp shots; 4 upper playfield orbits; 4 upper playfield targets; 10 Badnik targets
+- Stage 2: 4 ramp shots; 3 upper playfield orbits; 3 upper playfield targets; 10 Badnik targets
 - Stage 3: Left shots in order; Right shots in order; Upper playfield shots in order (left to right); 5 left orbits; 5 right orbits
 
 Possible awards from the slots that can be added to the prize bank include: points (10M or 50M), 1 additional token, spotting a hero towards **[Sonic Heroes multiball](#heading--heroes)**, **[rings](#heading--rings)** (10, 50 or 100), 1 **[Chao egg](#heading--chao)**, 1 **[kickback charge](#heading--kickback)**, or lighting **[extra ball](#heading--extraballs)**. Past the first stage of Casino Night, scoring 3 Eggman icons on the slots will remove the top award from the prize bank.
@@ -211,11 +209,21 @@ If the player makes it through all 3 stages, their next slot spin will score a f
 
 The lockup lights to start Boss Rush during single-ball play after winning 4, 9, and 12 **[boss battles](#heading--zones)**. While this mode is available, drop targets cannot be scored towards lighting **[Chaos Emerald multiball](#heading--emerald)**.
 
-Sonic and Shadow team up to defeat all of Eggman's machines in quick succession. Starting as a single-ball mode, the player is prompted to defeat the Eggman mech on the upper playfield, which will add a ball. The mode then becomes a multiball where the player must follow the flashing shots to take down Eggman's shield before they can damage the mech, move to the next phase, and add-a-ball. **[Bash dash](#heading--multiballs)** can be started during this mode and applies to all scoring. All scores are also multiplied by +25% for each ball in play past 1 ball (ie. with all 6 balls in play, scoring would be 2.5x).
+Sonic and Shadow team up to defeat all of Eggman's machines in quick succession. Starting as a single-ball mode, the player is prompted to defeat the Eggman mech on the upper playfield, which will add a ball. The mode then becomes a multiball where the player must follow the flashing shots to take down Eggman's shield before they can damage the mech, move to the next phase, and add-a-ball; blue shots represent Sonic attacking the shield and red shots represent Shadow attacking the shield. **[Bash dash](#heading--multiballs)** can be started during this mode and applies to all scoring. All scores are also multiplied by +25% for each ball in play past 1 ball (ie. with all 6 balls in play, scoring would be 2.5x).
 
-(*Need requirements for defeating each boss. I know boss 7 requires all 5 lower playfield shots to be made before damage can be dealt*)
+Add-a-ball is lit at the lockup by completing all 6 badnik targets (lit green). One add-a-ball can be scored per boss rush.
 
-If the player fails to defeat all 7 of Eggman's machines in the same mode, their progress will be saved the next time they reach the mode. The player's best time is also saved if they were able to complete the mode.
+Boss difficulty is as follows:
+
+- Boss 1 - 1 hit is needed
+- Boss 2 - hit 1 blue shot to lower shield. 1 hit is needed
+- Boss 3 - hit 1 blue and 1 red shot to lower shield. 1 hit is needed
+- Boss 4 - hit 2 blue and 2 red shots to lower shield. 1 hit is needed
+- Boss 5 - hit 2 blue and 2 red shots to lower shield. 2 hits are needed
+- Boss 6 - hit 3 blue and 3 red shots to lower shield. 2 hits are needed
+- Boss 7 - hit 5 purple shots to lower shield (exclusively on the lower playfield). 2 hits are needed
+
+The player's best time is saved if they were able to complete the mode.
 
 <h3 id="heading--supersonic">Super Sonic:</h3>
 
@@ -227,7 +235,7 @@ This mode is currently not implemented and instead scores 100M while also removi
 
 Only one multiball mode can be active at a time, but they can stack with currently active **[zones](#heading--zones)** up until the player reaches the Goal Ring. If the player has reached the Goal Ring, the zone timer will pause and checkpoint shots will be disabled to prevent the player from starting Boss Battle during a multiball.
 
-**Bash Dash**: During any multiball mode, shooting the left standup target will hold the ball there temporarily and increase the jackpot multiplier, which starts at 2x, 3x if the player has successfully recovered the **[Master Emerald](#heading--feature)**. Repeatedly hitting the held ball will increase the jackpot multiplier by +1x for the duration of Bash Dash (+2x with Master Emerald found). This scoring opportunity disappears after 10 seconds (+4 seconds by hitting the left standup target during normal play), but can be relit by collecting **[rings](#heading--rings)** during the multiball. The Bash Dash timer also pauses when **[Chaos Control](#heading--control)** is active.
+**Bash Dash**: During any multiball mode (as well as during **[Boss Rush](#heading--boss)** described above), shooting the left standup target will hold the ball there temporarily and increase the jackpot multiplier, which starts at 2x, 3x if the player has successfully recovered the **[Master Emerald](#heading--feature)**. Repeatedly hitting the held ball will increase the jackpot multiplier by +1x for the duration of Bash Dash (+2x with Master Emerald found). This scoring opportunity disappears after 10 seconds (+4 seconds by hitting the left standup target during normal play), but can be relit by collecting **[rings](#heading--rings)** during the multiball. The Bash Dash timer also pauses when **[Chaos Control](#heading--control)** is active.
 
 <h3 id="heading--emerald">Chaos Emerald Multiball:</h3>
 
@@ -243,7 +251,7 @@ While in multiball, along with scoring jackpots, the player can collect Chaos Em
 - **6**: Shoot all four targets (two on upper playfield, two on lower playfield), then lockup to collect.
 - **7**: Make all lab orbit, target, and ramp shots, then lockup to collect.
 
-The orbits and ramps are lit for jackpots, with the upper playfield shots lit for 2x jackpots. The last jackpot of each set is a super jackpot that starts at 2M. These awards are much lower than the more substantial points and utility of Emeralds, which increase the frozen timers during **[Chaos Control](#heading--control)** by +15 seconds per emerald, give unique perks, and qualify the **Super Sonic [feature mode](#heading--feature)** once all 7 are found.
+The orbits and ramps are lit *red* for jackpots, with the upper playfield shots lit for 2x jackpots. The last jackpot of each set is a super jackpot that starts at 2M. These awards are much lower than the more substantial points and utility of Emeralds, which increase the frozen timers during **[Chaos Control](#heading--control)** by +15 seconds per emerald, give unique perks, and qualify the **Super Sonic [feature mode](#heading--feature)** once all 7 are found.
 
 Each color of Chaos Emerald provides a different perk that matches with the color of a playfield feature. On normal settings, the colors are randomized.
 
@@ -257,7 +265,7 @@ Each color of Chaos Emerald provides a different perk that matches with the colo
 
 <h3 id="heading--heroes">Sonic Heroes Multiball:</h3>
 
-There are four teams of three heroes that can be earned by completing the HERO inlanes, which cycle with the flippers. Pressing the action button will change the currently active team.
+There are four teams of three heroes that can be earned by completing the HERO inlanes, which cycle with the flippers. Pressing the action button will change the currently active team if **[Chaos Control](#heading--control)** isn't qualified. Heroes can also be earned by making "Award Hero" **[skill shots](#heading--skillshots)** or individually during **[Casino Night](#heading--casino)** past stage 2.
 
 As soon as the player has collected all three members of one team, the left standup target will start Sonic Heroes Multiball. The player can delay this multiball and collect more teams by pressing the action button during the intro animation. When a team is completed, their respective shot will score 1.25x its normal value (Chaotix - left orbit, Dark - left ramp, Sonic - right ramp, Rose - right orbit).
 
@@ -267,7 +275,7 @@ Shoot jackpots to increase the value per jackpot by 100k and light the super jac
 
 <h3 id="heading--rings">Ring Combos:</h3>
 
-Rings can be scored at any time during the game and are mainly used to determine the player's score during **[zones](#heading--zones)**, increase the **[end-of-ball bonus](#heading--bonus)**, and to determine shot values during **[spin dash](#heading--spindash)** and **[feature modes](#heading--feature)**. Light rings by rolling through inlanes or repeatedly shooting the orbits, and collect them by shooting yellow shots near them as combos, with lit zone shots increasing the ring counter regardless of if rings are currently available. Collect 50 rings + 25 per activation to light the left outlane **[kickback](#heading--kickback)** or add a charge to the kickback if already lit. Collect 100 rings to light the **[extra ball](#heading--extraballs)** at the center ramp.
+Rings can be scored at any time during the game and are mainly used to determine the player's score during **[zones](#heading--zones)**, increase the **[end-of-ball bonus](#heading--bonus)**, and to determine shot values during **[spin dash](#heading--spindash)** and **[feature modes](#heading--feature)**. Light rings by rolling through inlanes or repeatedly shooting the orbits, and collect them by shooting yellow shots near them as combos, or comboing lit zone shots. Collect 50 rings + 25 per activation to light the left outlane **[kickback](#heading--kickback)** or add a charge to the kickback if already lit. Collect 100 rings to light the **[extra ball](#heading--extraballs)** at the center ramp.
 
 *The yellow **[Chaos Emerald](#heading--emerald)** multiplies all rings by 1.5x.*
 
@@ -281,7 +289,7 @@ Hitting the Chao target on the very left of the playfield spawns a Chao egg and 
 
 <h3 id="heading--badnik">Badnik Attack:</h3>
 
-The battle zone targets surrounding the center ramp represent Eggman's army of mechanized animals sent to defeat Sonic. Once all six targets are completed, a timed Badnik Attack mode will start, where further shots to the targets score increasing points but increase in difficulty with each wave defeated. Shooting the upper playfield targets while a Badnik Attack is running will start a hurry-up on the upper playfield, which can complete an entire wave of Badniks in one shot. Defeated Badniks add to **[end-of-ball bonus](#heading--bonus)**.
+The battle zone targets surrounding the center ramp represent Eggman's army of mechanized animals sent to defeat Sonic. Once all six targets are completed, a timed Badnik Attack mode will start, where the magnet will activate at the battle zone and further shots to the targets score increasing points but increase in difficulty with each wave defeated. Shooting an upper playfield target while a Badnik Attack is running will start a hurry-up at the other upper playfield target, which can complete an entire wave of Badniks in one shot. Defeated Badniks add to **[end-of-ball bonus](#heading--bonus)**.
 
 *The red **[Chaos Emerald](#heading--emerald)** allows for unlimited hurry-ups during this mode and boosts its overall scoring.*
 
@@ -302,6 +310,8 @@ Every time the player reaches a **checkpoint** in a **[zone](#heading--zone)**, 
 <h3 id="heading--tails">Tails Hurry-Up:</h3>
 
 Make 50 spins using the spinner on the upper playfield to qualify the left inlane for Tails hurry-up, which will hold the ball, light a random shot on that can be hit from the left flipper to score a hurry-up, then release the ball. The value for each successive hurry-up adds the value from the previous one to the total.
+
+The first completed **[boss battle](#heading--zones)** awards **Boosted Tails Hurry-Up**, adding 1/4 of the value from the defeated boss to the hurry-up.
 
 *The white **[Chaos Emerald](#heading--emerald)** reduces the number of spins required to light the hurry-up and boosts its scoring.*
 
