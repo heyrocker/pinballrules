@@ -42,7 +42,7 @@ opdb_id: "GV8wB"
 - Display and Animations:
 - Sound Design: Jerry Thompson
 - Release Date: March 2026
-- Wiki Rulesheet based on Code Rev: 0.87
+- Wiki Rulesheet based on Code Rev: 0.88
   - *Edit the Code revision, if applicable, when you make changes*
 - Original Wiki Rulesheet hosted on [Pinball Rulesheets](/stern/pokemon-rulesheet)
 
@@ -118,9 +118,11 @@ The capture sequence has different purple targets lit depending on how many Poke
 
 ### Rival Battles: {#heading--battle}
 
-Rival battles put the trainers head-to-head against each other. Defeat the rival's Pokémon by shooting flashing shots and battlefield targets. Pokemon with more than one type classification will alternate attacks of different types with each shot (ie: Bulbasaur is grass / poison-type, so they can deal those two attack types). The battlefield targets build up an arena bonus that can be scored at the center lane, while other shots have their points multiplied by any active **[shot X](#heading--shotx)** and boosted by any completed **[TEAM features](#heading--team)**.
+Rival battles put the trainers head-to-head against each other. Choose one of four Pokemon to fight with at the start of the battle with the flippers and action button. Eevee can be used during battles once three **[Eevee evolution combos](#heading--eeveecombos)** have been made during the current game.
 
-Shoot the town scoop when flashing after having dealt 3 shots worth of damage to switch out your Pokémon. The right flipper changes which Pokemon will be chosen, and if one type is super-effective against the opposing team, their insert will be flashing quicker than the others. If one faints, the next Pokemon in your party will automatically be queued up, though completing the training targets will heal the currently active Pokemon (only one heal can be used per Pokemon swapped out). The player always starts as Pikachu (Electric).
+Defeat the rival's Pokémon by shooting flashing shots and battlefield targets. Pokemon with more than one type classification will alternate attacks of different types with each shot (ie: Bulbasaur is grass / poison-type, so they can deal those two attack types). The battlefield targets build up an arena bonus that can be scored at the center lane, while other shots have their points multiplied by any active **[shot X](#heading--shotx)** and boosted by any completed **[TEAM features](#heading--team)**. More points are scored for super-effective attacks.
+
+Shoot the town scoop when flashing after having dealt 3 shots worth of damage to switch out your Pokémon. The right flipper changes which Pokemon will be chosen, and if one type is super-effective against the opposing Pokemon, their insert will be flashing quicker than the others. If one faints, the next Pokemon in your party will automatically be queued up, though completing the training targets will heal the currently active Pokemon (only one heal can be used per Pokemon swapped out).
 
 Using **[Pokedex Assists](#heading--assists)** while in a rival battle will prioritize the most valuable currently lit shot, or if all shots are worth the same value, the one that deals the most damage.
 
@@ -158,12 +160,13 @@ TEAM features are lit in the following order:
 
 Shoot the BATTLE targets to lower the Meowth balloon, with the center lane spotting targets that haven't been hit. Making a **[super skill shot](#heading--skillshots)** to the center lane also instantly lowers the balloon.
 
-Once the balloon is lowered, shoot the balloon 4 times to start the first Team Rocket multiball at the lane below it. Hitting the lane underneath the balloon as a "sneak-in" will light the multiball instantly. The second Team Rocket multiball takes 5 shots to the balloon to light, and then must be started by hitting the lane underneath it.
+Once the balloon is lowered, shoot the balloon 4 times to start the first Team Rocket multiball at the lane below it. Hitting the lane underneath the balloon as a "sneak-in" will light the multiball instantly. The second Team Rocket multiball takes 5 shots to the balloon to light, and then must be started by hitting the lane underneath it; and the third takes 7 hits, with one additional shot to the center lane needed.
 
 Completing any **[rival battle](#heading--battle)** will increase the scoring multiplier for Team Rocket multiballs by +1x to a maximum of 3x, in addition to any other applicable multipliers.
 
 - **Team Rocket Multiball 1**: The ramps and balloon are lit to score jackpots. Score 6 jackpots at any shot to light the lane under the balloon for super jackpot. Once the super jackpot is scored, a **[shot multiplier](#heading--shotx)** will be qualified, and the outer ramps and orbits will light for 15 seconds to score unlimited super jackpots before the multiball process resets. For the second+ jackpot cycles, 8 jackpots are required to light super jackpot.
 - **Team Rocket Multiball 2**: Battle the mecha-Meowth being powered by Vanillite and their evolutions. Hitting red shots will "freeze" them (turning them blue) and increase the jackpot multiplier. Hitting a "frozen" shot will decrease the jackpot multiplier, but increase the base jackpot value. The jackpot can be scored at the Meowth balloon after freezing a shot (+1 frozen shot per subsequent multiball). Scoring 2 jackpots (+1 jackpot per round) will light the center lane for super jackpot, which qualifies a **shot multiplier** once scored.
+- **Team Rocket Multiball 3**: Meowth's mecha has cornered everyone! Shooting the balloon increases the multiball jackpot by 30k as both the balloon and BATTLE targets are hit. Make one shot to score a jackpot, then shoot the same shot again to score a 2x jackpot. Shoot the center lane to score a super jackpot worth the jackpot total, which qualifies a **shot multiplier** once scored.
 
 Add-a-ball is available in all Team Rocket multiballs by completing the BATTLE targets, then pressing the action button while blinking green.
 
@@ -211,7 +214,11 @@ Collecting 50 Poke Balls in a game lights the **[extra ball](#heading--extraball
 
 ### Eevee Evolution Combos: {#heading--eeveecombos}
 
-There are 8 secret combo sequences which, when completed, will collect an Eevee Evolution. Each combo scores 2.5M + 500k per unique combo made. Collecting all 8 combos awards 10M and resets the combos so they can be scored again (but will not reset the combo value).
+There are 8 secret combo sequences which, when completed, will collect an Eevee Evolution. Each combo scores 2.5M + 500k per unique combo made. 
+
+Collecting 3 Eevee combos allows the player to use Eevee during **[rival battles](#heading--battle)**.
+
+Collecting all 8 combos awards 10M and resets the combos so they can be scored again (but will not reset the combo value).
 
 * Vaporeon: Left Ramp - Right Ramp - Battlefield
 * Jolteon: Right Ramp - Left Orbit - Center Playfield X Target
@@ -272,8 +279,8 @@ Pikachu vs. Gyarados is a 6-ball multiball where all shots are lit to score jack
 
 Light the right ramp to start either mini-wizard mode by playing all four level 1 or level 2 **[story modes](#heading--missions)**. The mode will only start if no other modes are currently running. The player gets a choice between which mode they want to start; once the level 2 modes are played, the mode they didn't choose the first time will start.
 
-- **Pikachu vs. Lucario**: This mode is separated into two phases, a single-ball build phase and a multiball phase, with 15 seconds of ball save given at the start of the build phase. During the build phase, the orbit shots and left ramp are lit to increase the jackpot by 250k per shot, and light the right ramp to virtually lock a ball for the multiball phase after 3 build shots are made. Once the player drains, or locks the maximum number of balls (6-ball multiball), the multiball phase will start. During multiball, two shots are lit at a time to score the jackpot value x balls in play, and move to another shot that hasn't been hit yet. Making a total of 10 jackpots will light the right ramp. Shoot the right ramp to light the left ramp to complete the mode for a super jackpot worth the value of all the jackpots combined, or keep shooting blue jackpots to increase the value.
-- **Pikachu vs. Charizard**: 4-ball multiball mode with scoring determined by the number of **story modes** that have been successfully completed. The four orbits and ramps are each lit to start a phase. Each phase uses 10% of the total score from that shot's respective story mode (ie. shooting the left orbit will start a phase using the values from Bulbasaur 1) as the base shot value. Shooting two lit shots while in the phase will light the Pokedex captive ball to score the total value of the shots x balls in play, though the value can be increased by hitting further lit shots before the captive ball. Repeating this process, once for all four major shots, will light the center lane to win the battle and score a super jackpot hurry-up starting at the total of all shots made up until the center lane was shot. The maximum value of this hurry-up is 100M (200M with **[2x playfield](#heading--berries)** active). If the player drains down to a single ball during Pikachu vs. Charizard, they will have 15 seconds to either hit a lit shot or hit the captive ball to add a ball & continue the multiball. The mode ends once the player either scores the super jackpot or times out of the last chance.
+- **Pikachu vs. Lucario**: This mode is separated into two phases, a single-ball build phase and a multiball phase, with 15 seconds of ball save given at the start of the build phase. During the build phase, the orbit shots and left ramp are lit to increase the jackpot by 250k per shot (starting at 10% of the value from all played modes), and light the right ramp to virtually lock a ball for the multiball phase after 3 build shots are made. Once the player drains, or locks the maximum number of balls (6-ball multiball), the multiball phase will start. During multiball, two shots are lit at a time to score the jackpot value x balls in play, and move to another shot that hasn't been hit yet. Making a total of 10 jackpots will light the right ramp. Shoot the right ramp to light the left ramp to complete the mode for a super jackpot worth the value of all the jackpots combined, or keep shooting blue jackpots to increase the value.
+- **Pikachu vs. Charizard**: 4-ball multiball mode with scoring determined by the number of **story modes** that have been successfully completed. The four orbits and ramps are each lit to start a phase. Each phase uses 20% of the total score from that shot's respective story mode (ie. shooting the left orbit will start a phase using the values from Bulbasaur 1 / 2) as the base shot value. Shooting two lit shots while in the phase will light the Pokedex captive ball to score the total value of the shots x balls in play, though the value can be increased by hitting further lit shots before the captive ball. Repeating this process, once for all four major shots, will light the center lane to win the battle and score a super jackpot hurry-up starting at the total of all shots made up until the center lane was shot. The maximum value of this hurry-up is 100M (200M with **[2x playfield](#heading--berries)** active). If the player drains down to a single ball during Pikachu vs. Charizard, they will have 15 seconds to either hit a lit shot or hit the captive ball to add a ball & continue the multiball. The mode ends once the player either scores the super jackpot or times out of the last chance.
 
 ## Arena Battle (Mini-Wizard Mode): {#heading--arena}
 
@@ -285,5 +292,5 @@ The Arena Battle has the same basic rules as the **[Rival Battles](#heading--bat
 - **Sandslash** (Ground) - Damage is dealt to the currently active Pokemon over time, even when Sandslash isn't in the middle of an attack. Switching or healing Pokemon will circumvent this.
 - **Talonflame** (Fire / Flying) - Talonflame uses its Fly attack and becomes temporarily invincible to damage. The player can deal damage after Talonflame is recovering from their attack.
 - **Gengar** (Ghost / Poison) - All lights are turned off.
-- **Metagross** (Steel / Psychic) - Flippers are reversed and no Pokemon can be healed while Metagross is present.
-- **Salamence** (Dragon / Flying) - Attacks hard and attacks often...
+- **Metagross** (Steel / Psychic) - Flippers are reversed and no Pokemon can be healed while Metagross is present. Ball save is active when the flippers are about to reverse and go back to normal.
+- **Salamence** (Dragon / Flying) - Attacks hard and attacks often. All switches count to deal damage but major damage can only be done by hitting ramps & orbits.
