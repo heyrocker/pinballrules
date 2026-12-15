@@ -41,6 +41,7 @@ This is a one stop reference list for games with their current code number. Any 
 
 | Game Title                            | Latest Version | Release Date |
 |---------------------------------------|----------------|--------------|
+| AC/DC Remastered           | 0.87           | Dec 03, 2026 |
 | Jurassic Park                         | 1.16           | Jul 1, 2026  |
 | Stranger Things                       | 1.13           | Jul 1, 2026  |
 | Godzilla                              | 1.16           | Aug 26, 2026 |
@@ -51,8 +52,8 @@ This is a one stop reference list for games with their current code number. Any 
 | Dungeons & Dragons: The Tyrant's Eye  | 1.11           | Oct 29, 2026 |
 | King Kong: Myth of Terror Island      | 1.01           | Nov 24, 2026  |
 | Star Wars: Fall of the Empire         | 0.98           | Nov 3, 2026  |
-| The Walking Dead Remastered           | 0.94           | Oct 22, 2026 |
-| Pokémon                               | 0.87           | Oct 29, 2026 |
+| The Walking Dead Remastered           | 0.95           | Dec 10, 2026 |
+| Pokémon                               | 0.88           | Dec 09, 2026 |
 | Pokémon (Home Edition)                | 1.04           | Oct 29, 2026 |
 | Transformers: More Than Meets the Eye | 0.96           | Oct 27, 2026 |
 | Fallout                               | 0.82           | Nov 12, 2026 |
@@ -69,8 +70,8 @@ Beta updates not listed (any one can opt in to installing them)
 | The Godfather | 2.03           | Mar 25, 2025   | [Log](https://marketing.jerseyjackpinball.com/gf/godfather_changelog.txt) |
 | Elton John | 2.04           | Oct 29, 2026   | [Log](https://marketing.jerseyjackpinball.com/ej/eltonjohn_changelog.txt) |
 | Avatar: The Battle for Pandora | 1.03           | Oct 29, 2026    | [Log](https://marketing.jerseyjackpinball.com/av/avatar_changelog.txt) |
-| Harry Potter | 1.26           | Apr 14, 2026 | [Log](https://marketing.jerseyjackpinball.com/hp/hp_changelog.txt) |
-| Sonic the Hedgehog | 0.96          | Oct 29, 2026   | [Log](https://marketing.jerseyjackpinball.com/sonic/sonic_changelog.txt) |
+| Harry Potter | 1.27           | Dec 1, 2026 | [Log](https://marketing.jerseyjackpinball.com/hp/hp_changelog.txt) |
+| Sonic the Hedgehog | 0.97          | Dec 10, 2026   | [Log](https://marketing.jerseyjackpinball.com/sonic/sonic_changelog.txt) |
 
 ## <a name="heading--multi"></a>Multimorphic Pinball
 [Download code and release notes for all Multimorphic pinball machines here](https://www.multimorphic.com/account/software/), or directly from the P3 connected to the internet.
@@ -109,7 +110,7 @@ Beta updates not listed (any one can opt in to installing them)
 
 | Game Title | Latest Version | Release Date | Links | Change Log |
 | --- | --- | --- | --- | --- |
-| Bon Jovi | 2026.10.14 | [Code](https://www.dropbox.com/scl/fi/u21vl5kkhv032ntmkqfy9/BOF_JOVI_20261014.zip?rlkey=34rqwggqjyurgr970ktiv0eib&st=pz4upstc&dl=0) | [Change Log](https://shop.kollectfun.com/bon-jovi-code-update/) |
+| Bon Jovi | 2026.12.11 | [Code](https://www.dropbox.com/scl/fi/g4910pbg1knuoswzw8mev/BOF_JOVI_20261211.zip?rlkey=3hjz8xuy9hbyds9130v0nqylo&st=7usncpqb&dl=0) | [Change Log](https://shop.kollectfun.com/bon-jovi-code-update/) |
 
 ## <a name="heading--spooky"></a>Spooky Pinball
 [Download code for all Spooky pinball machines here.](https://www.spookypinball.com/game-support/)
