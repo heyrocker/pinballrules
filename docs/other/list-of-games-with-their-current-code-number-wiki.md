@@ -50,13 +50,13 @@ This is a one stop reference list for games with their current code number. Any 
 | The Uncanny X-Men                     | 0.98           | Jul 1, 2026  |
 | Metallica Remastered                  | 1.05           | Nov 24, 2026  |
 | Dungeons & Dragons: The Tyrant's Eye  | 1.11           | Oct 29, 2026 |
-| King Kong: Myth of Terror Island      | 1.01           | Nov 24, 2026  |
+| King Kong: Myth of Terror Island      | 1.03           | Dec 22, 2026  |
 | Star Wars: Fall of the Empire         | 0.98           | Nov 3, 2026  |
-| The Walking Dead Remastered           | 0.95           | Dec 10, 2026 |
+| The Walking Dead Remastered           | 0.96           | Dec 22, 2026 |
 | Pokémon                               | 0.88           | Dec 09, 2026 |
 | Pokémon (Home Edition)                | 1.04           | Oct 29, 2026 |
 | Transformers: More Than Meets the Eye | 0.96           | Oct 27, 2026 |
-| Fallout                               | 0.82           | Nov 12, 2026 |
+| Fallout                               | 0.83           | Dec 17, 2026 |
 
 ## <a name="heading--jjp"></a>Jersey Jack Pinball
 [Download code for all JJP pinball machines here.](https://www.jerseyjackpinball.com/support/downloads/)
