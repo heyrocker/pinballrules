@@ -137,9 +137,11 @@ Staged Flipper functionality, meaning the lower and upper right flipper gets act
 
 1.0.1 is just a hotfix, not a full update file. Needs 1.0 installed first.
 
-| Game Title | Latest Version | Release Date | Link | Hotfix Link | Change Log | Support |
+1.0.2 is an full update.
+
+| Game Title | Latest Version | Release Date | Link | Hotfix Link | Change Log | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| Predator | 1.0.1 | May 25, 2026 | [Code](https://www.pinballbrothers.com/games/predator/updates/pbpp_predator_game_1_0.upd) | [Hotfix](https://www.pinballbrothers.com/games/predator/updates/pbpp_predator_game_1_0_1.upd) | [Updates](https://www.pinballbrothers.com/games/predator/updates/) | [Freshdesk Log](https://pinballbrothers.freshdesk.com/support/solutions/articles/80001185762-predator-game-updates) |
+| Predator | 1.0.2 | Dec 18, 2026 | [Code](https://www.pinballbrothers.com/games/predator/updates/pbpp_predator_game_1_0_2.upd) | | [Updates](https://pinballbrothers.freshdesk.com/support/solutions/articles/80001185762-predator-game-updates) | [Freshdesk Log](https://www.pinballbrothers.com/games/predator/updates/Release_notes_1_0_2.txt) |
 
 ## <a name="heading--dutch"></a>Dutch Pinball
 [Dutch Pinball code can be viewed by clicking on any product, then clicking Software Download on the right tab.](http://www.dutchpinball.com)
