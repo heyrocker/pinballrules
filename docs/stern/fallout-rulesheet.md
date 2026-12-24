@@ -513,8 +513,10 @@ Base Bonus:
 * 1M per Legendary Junk
 
 Bonus Multiplier (Bonus X):
-* Weapon Level: +1x per level (up to 6x max)
-* Tilt Warnings: +1x per remaining warning (up to +2x max)
+* Weapon Level: 1x per level (up to 6x max)
+* Tilt Warnings: 1x + 1x per remaining warning (up to 3x max)
+
+Weapon level and tilt warnings are multiplicative (e.g., weapon level 2 and 2 unused tilt warnings grant 2x times 3x = 6x bonus).
 
 ## Wizard Modes {#heading--wizard-modes}
 
