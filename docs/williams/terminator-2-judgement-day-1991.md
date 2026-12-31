@@ -4,6 +4,18 @@ manufacturer: "Williams"
 opdb_id: "GRo7K"
 ---
 
+# Terminator 2 (Williams 1981)
+
+**Terminator 2 (Williams 1991)**
+
+## Game Information & Overview: {#heading--gameinfo}
+
+- Manufacturer: Williams
+- Release Date: 1991
+- Original Wiki Rulesheet hosted on [gamespot](https://gamefaqs.gamespot.com/pinball/915946-terminator-2-judgment-day/faqs/1463)
+
+
+
 # The UNofficial TERMINATOR 2: Judgment Day Rule Sheet
 
 **Compiled by Dean St.Antoine**
