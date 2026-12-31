@@ -152,6 +152,7 @@ title: "Rulesheet Master List"
 
 |Game | Released | Designer | Rules/Code|
 |--- | --- | --- | ---|
+|[Terminator 2 Judgement Day (Williams 1991)](/williams/terminator-2-retry-1991) | | | |
 |[Barracora](/williams/barracora-williams-1981) | September 1981 | Roger Sharpe, Steve Epstein, Barry Oursler | Ed Suchocki|
 
 ### [*Return to top*](#heading--top)
