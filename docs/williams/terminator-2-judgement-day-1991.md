@@ -1,6 +1,7 @@
 ---
 title: "Terminator 2 Judgement Day (Williams 1991)"
 manufacturer: "Williams"
+opdb_id: "GRo7K"
 ---
 
 # The UNofficial TERMINATOR 2: Judgment Day Rule Sheet
