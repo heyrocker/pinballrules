@@ -4,9 +4,8 @@ manufacturer: "Williams"
 opdb_id: "GRo7K"
 ---
 
-# Terminator 2 (Williams 1981)
+# Terminator 2 - Judgement Day (Williams 1991)
 
-**Terminator 2 (Williams 1991)**
 
 ## Game Information & Overview: {#heading--gameinfo}
 
