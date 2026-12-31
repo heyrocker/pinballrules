@@ -1,3 +1,8 @@
+---
+title: "Terminator 2 Judgement Day (Williams 1991)"
+manufacturer: "Williams"
+---
+
 # The UNofficial TERMINATOR 2: Judgment Day Rule Sheet
 
 **Compiled by Dean St.Antoine**
